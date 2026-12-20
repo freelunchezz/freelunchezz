@@ -9,4 +9,4 @@
        
 </details>
           
-<img width="960" height="192" alt="Screenshot_20261219_204430_ibisPaint X" src="https://github.com/user-attachments/assets/307cfc2d-ffad-4204-b483-a51832354db8" />
+<img width="960" height="192" alt="Screenshot_20261219_204430_ibisPaint X" src="https://github.com/user-attachments/assets/5987993d-9be2-420a-ba8d-ef0ec2603c72" />
