@@ -4,7 +4,8 @@
 " it's not MAN - on, its Ma - no " ♡♥︎　　　　　　　　　　　　　　　　　　　　　
 <details>
   <summary><i>⌗ heyaa chud !</i></summary>
-　　　　　　　i just wanna share some... 𝙞𝙣𝙛𝙤𝙧𝙢𝙖𝙩𝙞𝙤𝙣 　　　　　　　. thizs person is very cuddlyy 　　　　　. :33 i LOVE kitties 　　　. i dont mind if you call me by any gender, but i really pref she/her ♡
+　　　　　　　i just wanna share some... 𝙞𝙣𝙛𝙤𝙧𝙢𝙖𝙩𝙞𝙤𝙣 　　　　　　　. thizs person is very cuddlyy 　, beware ! / you can always ask me if youre uncomfy , i'll TRY to stop.. 
+  　　　　　　　i love allz my friendss:33 ! unless we get into ALOT of.. arguments or such
 
        
 </details>
