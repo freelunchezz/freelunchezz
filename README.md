@@ -10,7 +10,7 @@
 
   <details>
   <summary><i> ♡ dni </i></summary>
-:3 　　　.　　　　proshippers , ( any similar to that ) tr*mp supporters , racists , sexists ! thats really all i have in mind! 
+:3 　　　.　　　　proshippers , ( any similar to that ) tr*mp supporters , racists , sexists ! if you ARE one of those and still interact, please explain to me why are you SO weird bro . . . / no offense :]
 </details>
 
 <details>
